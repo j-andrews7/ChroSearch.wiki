@@ -1,11 +1,21 @@
 ## **To Do**
 
-### For Numeric Search
-* Negative numbers
-* Numbers >100
-* Decimals rather than just integers
+### For Numeric Search 
+* Negative numbers - COMPLETE
+* Numbers >100 - COMPLETE
+* Decimals rather than just integers - COMPLETE
 
 ### For Text Search
 * Comma separated parameters
+
+### Performance
+* Multithreading 
+* Speed - Currently takes ~9 minutes for ~2.5 gb file
+* Graphing
+
+### Additional Features
+* Savable options
+* Save as .tsv, .bed, etc.
+* Import .csv, .bed, etc.
 
 
