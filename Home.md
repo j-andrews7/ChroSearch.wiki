@@ -17,5 +17,7 @@
 * Savable options
 * Save as .tsv, .bed, etc.
 * Import .csv, .bed, etc.
-
+* Fix awful icon
+* Correct splash
+* Get versioning to display correctly
 
