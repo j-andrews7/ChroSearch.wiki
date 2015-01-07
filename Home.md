@@ -20,4 +20,4 @@
 * Fix awful icon
 * Correct splash
 * Get versioning to display correctly
-
+* Use Mono to create version to deploy to OSX (MoMA tool)
